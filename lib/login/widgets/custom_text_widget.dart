@@ -20,7 +20,8 @@ class CustomTextWidget extends StatelessWidget {
         prefixIcon: Icon(iconofemail),
 
         suffixIcon: showPasswordIcon
-        ? IconButton(onPressed: onPressed, 
+        ? IconButton(
+          onPressed: onPressed, 
         icon: Icon(
           obscuretext
           ? Icons.visibility_off
